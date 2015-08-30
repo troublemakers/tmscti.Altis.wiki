@@ -6,6 +6,8 @@ The scenario assumes a simultaneous landing of two opposing forces (American and
 
 Each of these supply locations has got a number supply points that rise steadily at a rate of one per minute if controlled by a faction. Ordering supplies to a supply location will consume those supply points. Supply points from one supply locations cannot be used to order supplies at a different location.
 
+Teams will need highly effective logistics to be successful in this mission.
+
 # Victory conditions
 
 A team can win the game by achieving any of these objectives:
