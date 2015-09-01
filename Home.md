@@ -1,3 +1,5 @@
+Note: This document is used for planning. Not everything in here is implemented yet.
+
 Tmscti is a multiplayer Team-vs-Team mission for ArmA III. The goal for both teams is to conquer the entire island of Altis before the opposing team achieves that objective.
 
 This mission uses ACE3 and a sizable number of mods for vehicles and weapons. [TODO: Full list, tips on how and where to get the mods.]
